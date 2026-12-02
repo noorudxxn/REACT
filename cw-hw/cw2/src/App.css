@@ -1,0 +1,22 @@
+h1 {
+    background-color: white;
+    border-radius: 10px;
+}
+
+.personal-card {
+    max-width: 600px;
+    margin: auto;
+}
+
+.hobby-list {
+    text-align: left;
+    display: inline-block;
+}
+
+.hobby-list li {
+    margin-bottom: 8px;
+}
+
+#message {
+    font-size: 18px;
+}
