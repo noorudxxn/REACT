@@ -1,0 +1,24 @@
+#root {
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+ul {
+  margin-top: 20px;
+}
+
+li {
+  padding: 8px;
+  margin-bottom: 5px;
+}
+
+p {
+  font-weight: bold;
+  margin-top: 15px;
+}
