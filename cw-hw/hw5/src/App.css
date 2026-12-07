@@ -1,0 +1,17 @@
+
+.nav-link {
+  color: white;
+}
+
+.nav-link:hover {
+  color: lightblue;
+}
+
+.nav-link.active {
+  color: blue;
+  font-weight: bold;
+}
+
+.card {
+  border: 1px solid gray;
+}
