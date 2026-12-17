@@ -17,6 +17,9 @@ function RedirectPage() {
     );
 
     useEffect(() => {
+        if (selectedUrl && selectedUrl.isDisabled) {
+            return;
+        }
 
         if (selectedUrl && !redirected.current) {
 
@@ -54,7 +57,11 @@ function RedirectPage() {
 
         <div className="home-container">
 
-            {selectedUrl ? (
+            {selectedUrl?.isDisabled ? (
+
+                <h2>This short URL has been disabled.</h2>
+
+            ) : selectedUrl ? (
 
                 <h2>Redirecting...</h2>
 

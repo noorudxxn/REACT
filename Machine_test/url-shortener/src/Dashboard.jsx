@@ -152,11 +152,13 @@ function Dashboard() {
 
                 clickCount: 0,
 
-                added_time: new Date().toLocaleString()
+                added_time: new Date().toLocaleString(),
+
+                isDisabled: false
 
             };
 
-            const updatedUrls = [...urls, newUrl];
+            const updatedUrls = [ newUrl, ...urls];
 
             updateStorage(updatedUrls);
 
@@ -183,6 +185,22 @@ function Dashboard() {
 
     }
 
+    // disable button
+
+    function handleToggleDisable(id) {
+    const updatedUrls = urls.map(url => {
+        if (url.id === id) {
+            return {
+                ...url,
+                isDisabled: !url.isDisabled
+            };
+        }
+
+        return url;
+    });
+
+    updateStorage(updatedUrls);
+}
 
     // Delete URL
 
@@ -466,6 +484,13 @@ function Dashboard() {
 
 
                                 <div className="url-actions">
+                                    
+                                    <button className={`btn ${item.isDisabled ? "btn-success" : "btn-warning"}`}
+                                    onClick={() => handleToggleDisable(item.id)}
+                                    
+                                    >
+                                        {item.isDisabled ? "Enable" : "Disable"}
+                                    </button>
 
                                     <button
 
